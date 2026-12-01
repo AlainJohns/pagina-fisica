@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Sebastián Ibazeta De la Rosa — Portafolio Docente en Física | UNMSM</title>
+  <meta name="description" content="Portafolio web educativo para la enseñanza de la Física a nivel universitario (pregrado). Interacción de la radiación con la materia con metodologías activas y TIC." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F141A'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='9' transform='rotate(32 32 32)' fill='none' stroke='%230E8A7D' stroke-width='2.6'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='9' transform='rotate(-32 32 32)' fill='none' stroke='%2314B8A6' stroke-width='2.6' opacity='0.8'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23F59E0B'/%3E%3Ccircle cx='49' cy='21' r='2.5' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#presentacion">Ir al contenido principal</a>
+
+  <!-- Navbar Sticky Frosted Glass -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#presentacion" class="brand" aria-label="Inicio del portafolio de Juan Ibazeta">
+        <span class="brand-wordmark">JUAN<span class="brand-accent">IBAZETA</span></span>
+        <span class="brand-badge">UNMSM · FÍSICA</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Abrir o cerrar menú de navegación"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+        <a href="#presentacion" class="nav-link is-active" data-section="presentacion">Presentación</a>
+        <a href="#propuesta" class="nav-link" data-section="propuesta">Propuesta</a>
+        <a href="#recursos" class="nav-link" data-section="recursos">Recursos</a>
+        <a href="#metodologias" class="nav-link" data-section="metodologias">Metodologías</a>
+        <a href="#tic" class="nav-link" data-section="tic">TIC</a>
+        <a href="#contacto" class="nav-link nav-cta" data-section="contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 · Hero + Presentación del Docente -->
+    <section id="presentacion" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Identity & Pitch -->
+          <div class="hero-content">
+            <p class="eyebrow">01 · PORTAFOLIO DOCENTE · METODOLOGÍA DE LA ENSEÑANZA EN FÍSICA</p>
+            <h1>Juan Sebastián Ibazeta De la Rosa</h1>
+            <p class="hero-role">
+              Licenciatura en Física · 9no ciclo · UNMSM — Física Nuclear, Médica y Computacional
+            </p>
+            <p class="hero-bio">
+              Estudiante de 9no ciclo de Física en la UNMSM e investigador en formación. Integro la simulación Monte Carlo de partículas, la programación científica en Python y las metodologías activas para transformar fenómenos subatómicos abstractos en modelos que el estudiante de pregrado puede visualizar, medir y validar con rigor.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#propuesta" class="btn btn-primary">Ver propuesta didáctica</a>
+              <a href="#contacto" class="btn btn-secondary">Contactar</a>
+              <button
+                type="button"
+                class="btn btn-ghost copy-email-btn"
+                data-email="juan.ibazeta1@unmsm.edu.pe"
+                aria-label="Copiar correo institucional juan.ibazeta1@unmsm.edu.pe"
+              >
+                <span class="btn-icon" aria-hidden="true">⎘</span>
+                <span class="copy-label">Copiar correo</span>
+              </button>
+            </div>
+
+            <div class="hero-metrics" aria-label="Indicadores clave del perfil">
+              <div class="metric-item">
+                <span class="metric-value">9no ciclo</span>
+                <span class="metric-label">UNMSM · Física</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">IEEE NPSS · INFISA</span>
+                <span class="metric-label">Investigación y liderazgo</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">4 códigos MC</span>
+                <span class="metric-label">Geant4, GATE, OpenTOPAS y OpenMC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enfoque Docente: 3 Pilares -->
+        <div class="subsection reveal">
+          <div class="subsection-head">
+            <p class="eyebrow">FILOSOFÍA DE ENSEÑANZA</p>
+            <h2>Enfoque pedagógico para la Física Universitaria</h2>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="card pillar-card">
+              <span class="card-tag">01 · FENÓMENO ANTES DEL FORMALISMO</span>
+              <h3>Intuición física visible</h3>
+              <p>
+                Antes de resolver ecuaciones diferenciales o secciones eficaces, el estudiante explora el comportamiento estocástico del haz en un medio real y formula hipótesis cualitativas comprobables.
+              </p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="card-tag">02 · SIMULACIÓN Y DATOS REALES</span>
+              <h3>Física computacional sin barreras</h3>
+              <p>
+                Acercar los principios de los códigos Monte Carlo (caminos libres medios y deposición de energía) mediante simuladores web y cuadernos en la nube que no requieren equipos especializados.
+              </p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="card-tag">03 · RIGOR ADAPTADO AL PREGRADO</span>
+              <h3>De la visualización al modelo matemático</h3>
+              <p>
+                Conectar las mediciones simuladas con la estadística de conteo de Poisson, regresiones lineales en escala semilogarítmica y criterios de protección radiológica ALARA.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Trayectoria y Stack Técnico -->
+        <div class="subsection reveal">
+          <div class="profile-grid">
+            <article class="card profile-card">
+              <div class="card-header-line">
+                <span class="card-tag accent-teal">TRAYECTORIA ACADÉMICA E INVESTIGATIVA</span>
+              </div>
+              <h3>Experiencia académica y liderazgo en Física</h3>
+              <ul class="clean-list">
+                <li>
+                  <strong>IEEE Nuclear &amp; Plasma Sciences Society (NPSS):</strong> Jefe del Área de Física Nuclear y Médica. Coordinación de grupos de estudio en simulación Monte Carlo de transporte de partículas y análisis dosimétrico con <code>Geant4</code>.
+                </li>
+                <li>
+                  <strong>Grupo de Investigación INFISA – UNMSM:</strong> Investigador en formación en Instrumentación Física y Aplicaciones. Autor y ponente principal en el <em>XXXI Simposio Peruano de Física</em> con el estudio <em>«Monitoreo de radiación ionizante ambiental en espacios exteriores de las Facultades y Escuelas de la UNMSM»</em>.
+                </li>
+              </ul>
+            </article>
+
+            <article class="card profile-card">
+              <div class="card-header-line">
+                <span class="card-tag accent-amber">HERRAMIENTAS CIENTÍFICAS Y ÁREAS</span>
+              </div>
+              <h3>Ecosistema técnico aplicado a la enseñanza</h3>
+              <div class="stack-group">
+                <span class="stack-label">Simuladores Monte Carlo</span>
+                <div class="chip-list">
+                  <span class="chip">Geant4</span>
+                  <span class="chip">GATE</span>
+                  <span class="chip">OpenTOPAS</span>
+                  <span class="chip">OpenMC</span>
+                </div>
+              </div>
+              <div class="stack-group">
+                <span class="stack-label">Cómputo científico y edición</span>
+                <div class="chip-list">
+                  <span class="chip">Python (NumPy · SciPy · Matplotlib)</span>
+                  <span class="chip">C++</span>
+                  <span class="chip">LaTeX</span>
+                </div>
+              </div>
+              <div class="stack-group">
+                <span class="stack-label">Áreas de formación base</span>
+                <div class="chip-list">
+                  <span class="chip">Mecánica Clásica</span>
+                  <span class="chip">Electromagnetismo</span>
+                  <span class="chip">Física Moderna</span>
+                  <span class="chip">Mecánica Cuántica</span>
+                  <span class="chip">Física Estadística</span>
+                  <span class="chip">Estado Sólido</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Ficha de Selección Didáctica -->
+    <section id="propuesta" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 · FICHA DE SELECCIÓN DIDÁCTICA</p>
+          <h2>Propuesta educativa del portafolio</h2>
+          <p class="section-lead">
+            Selección curricular estructurada para la unidad de Física Nuclear y Radiaciones en pregrado, integrando simulación computacional, análisis de datos y trabajo colaborativo.
+          </p>
+        </div>
+
+        <div class="meta-grid reveal">
+          <article class="card meta-card">
+            <span class="meta-step">01 · NIVEL EDUCATIVO</span>
+            <h3>Universitario · Pregrado</h3>
+            <p>
+              Estudiantes de Ciencias Físicas e Ingeniería (5.º a 7.º ciclo) en asignaturas de <strong>Física Moderna</strong>, <strong>Física Nuclear Introductoria</strong> o <strong>Laboratorio Avanzado</strong>.
+            </p>
+          </article>
+
+          <article class="card meta-card">
+            <span class="meta-step">02 · TEMA SELECCIONADO</span>
+            <h3>Interacción de la Radiación con la Materia</h3>
+            <p>
+              Ley de atenuación exponencial de fotones <code>I(x) = I₀ e<sup>−μx</sup></code>, dispersión múltiple de electrones β⁻ y deposición selectiva de dosis en el <strong>Pico de Bragg</strong> (iones ¹²C).
+            </p>
+          </article>
+
+          <article class="card meta-card">
+            <span class="meta-step">03 · METODOLOGÍA ACTIVA</span>
+            <h3>Flipped + ABC + AOP</h3>
+            <p>
+              Secuencia articulada: apropiación conceptual previa mediante <strong>Aula Invertida</strong>, toma de decisiones en blindaje vía <strong>ABC</strong> y modelado Monte Carlo con <strong>AOP</strong>.
+            </p>
+          </article>
+
+          <article class="card meta-card">
+            <span class="meta-step">04 · INTEGRACIÓN TIC</span>
+            <h3>Ecosistema Web e IA</h3>
+            <p>
+              Simuladores interactivos (PhET), laboratorios virtuales (Physics Aviary / CloudLabs), Python en Google Colab, evaluación en vivo (Kahoot! / Quizizz) e IA como tutor crítico.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Recursos Educativos -->
+    <section id="recursos" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 · RECURSOS EDUCATIVOS</p>
+          <h2>Materiales didácticos que acompañan las sesiones</h2>
+          <p class="section-lead">
+            Recursos diseñados para guiar al estudiante desde la intuición visual del fenómeno hasta el tratamiento estadístico de datos y la modelación computacional.
+          </p>
+        </div>
+
+        <div class="two-col-grid reveal">
+          <article class="card resource-card">
+            <div class="resource-top">
+              <span class="card-tag accent-teal">MATERIAL TEÓRICO-PRÁCTICO</span>
+              <span class="mono-pill">LaTeX · PDF</span>
+            </div>
+            <h3>Guías de Aprendizaje y Solucionarios</h3>
+            <p>
+              Fichas estructuradas con la deducción paso a paso de la ley de Beer-Lambert, cálculo de la capa hemirreductora (<code>HVL = ln(2) / μ</code>), ejercicios resueltos con análisis dimensional y problemas graduados por dificultad.
+            </p>
+            <ul class="bullet-compact">
+              <li>Incluye formulario de secciones eficaces (fotoeléctrico, Compton y pares).</li>
+              <li>Preguntas de predicción conceptual previas a cada cálculo numérico.</li>
+            </ul>
+          </article>
+
+          <article class="card resource-card">
+            <div class="resource-top">
+              <span class="card-tag accent-violet">CÓMPUTO EN LA NUBE</span>
+              <span class="mono-pill">Python · Colab</span>
+            </div>
+            <h3>Cuadernos Interactivos y Simuladores</h3>
+            <p>
+              Plantillas ejecutables en Google Colab para muestrear caminos libres medios estocásticos <code>s = −ln(1 − u)/μ</code>, graficar histogramas de penetración y contrastar resultados estocásticos con curvas analíticas teóricas.
+            </p>
+            <ul class="bullet-compact">
+              <li>Cero configuración local: funciona desde cualquier navegador web.</li>
+              <li>Inspirado en flujos de trabajo de <code>OpenMC</code> y <code>Geant4</code> simplificados a 1D.</li>
+            </ul>
+          </article>
+
+          <article class="card resource-card">
+            <div class="resource-top">
+              <span class="card-tag accent-amber">MULTIMEDIA PRE-CLASE</span>
+              <span class="mono-pill">8–12 min</span>
+            </div>
+            <h3>Cápsulas Audiovisuales y Mapas de Interacción</h3>
+            <p>
+              Microvideos explicativos acompañados de mapas conceptuales sobre el dominio de cada mecanismo de interacción según el número atómico <em>Z</em> del material y la energía incidente <em>E₀</em> del haz.
+            </p>
+            <ul class="bullet-compact">
+              <li>Comparación visual entre frenado fotónico, electrónico y hadrónico.</li>
+              <li>Subtitulados y acompañados de un control diagnóstico breve antes de clase.</li>
+            </ul>
+          </article>
+
+          <article class="card resource-card">
+            <div class="resource-top">
+              <span class="card-tag accent-teal">EXPERIMENTACIÓN VIRTUAL</span>
+              <span class="mono-pill">Datos · Casos</span>
+            </div>
+            <h3>Protocolos de Laboratorio Virtual y Banco de Casos</h3>
+            <p>
+              Guías de toma de datos con detectores Geiger-Müller virtuales variando espesor y material, incorporando propagación de incertidumbre de Poisson (<code>σₙ = √N</code>) y regresión lineal de <code>ln(I/I₀) = −μx</code>.
+            </p>
+            <ul class="bullet-compact">
+              <li>Rúbricas claras para informes científicos breves y defensa de casos.</li>
+              <li>Elimina riesgos radiológicos reales y facilita repetir ensayos.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Secuencia de Sesión Modelo -->
+        <div class="sequence-strip card reveal" aria-label="Secuencia didáctica de una sesión modelo">
+          <div class="sequence-header">
+            <span class="eyebrow">SECUENCIA DE SESIÓN MODELO</span>
+            <h3>Articulación de recursos en una clase universitaria de 2 horas</h3>
+          </div>
+          <div class="sequence-steps">
+            <div class="seq-step">
+              <span class="seq-badge">ANTES · 25 min</span>
+              <h4>Exploración autónoma</h4>
+              <p>Cápsula audiovisual + prueba rápida de atenuación en el simulador PhET + cuestionario diagnóstico en Google Forms.</p>
+            </div>
+            <div class="seq-step">
+              <span class="seq-badge">DURANTE · 90 min</span>
+              <h4>Discusión y laboratorio</h4>
+              <p><em>Peer Instruction</em> con Kahoot!, toma de datos virtuales (Pb vs. Al vs. Agua) y resolución colaborativa del caso de blindaje.</p>
+            </div>
+            <div class="seq-step">
+              <span class="seq-badge">DESPUÉS · Autónomo</span>
+              <h4>Modelado y síntesis</h4>
+              <p>Ajuste de la curva en Python (Google Colab), verificación del error relativo frente a la teoría y entrega en Google Classroom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Metodologías Activas -->
+    <section id="metodologias" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 · METODOLOGÍAS ACTIVAS</p>
+          <h2>Cómo se enseña el tema en el aula</h2>
+          <p class="section-lead">
+            Tres metodologías complementarias recomendadas en el curso, aterrizadas en actividades concretas sobre interacción radiación-materia.
+          </p>
+        </div>
+
+        <div class="methods-grid reveal">
+          <!-- Flipped Classroom -->
+          <article class="card method-card">
+            <div class="method-head">
+              <span class="method-badge badge-teal">FC</span>
+              <div>
+                <span class="method-eyebrow">METODOLOGÍA 01</span>
+                <h3>Aula Invertida (Flipped Classroom)</h3>
+              </div>
+            </div>
+            <p class="method-summary">
+              Traslada la exposición teórica inicial fuera del aula para dedicar el tiempo presencial al debate conceptual, la experimentación y la resolución guiada de dudas.
+            </p>
+            <ol class="phase-list">
+              <li>
+                <strong>Pre-clase:</strong> El estudiante revisa la cápsula sobre fotones y partículas cargadas y resuelve un quiz de 4 preguntas en Quizizz para detectar concepciones previas erróneas.
+              </li>
+              <li>
+                <strong>En clase:</strong> Votación conceptual con Kahoot! (<em>«¿Qué material produce menor radiación secundaria ante electrones rápidos?»</em>) y contraste inmediato mediante simulaciones interactivas en PhET.
+              </li>
+              <li>
+                <strong>Post-clase:</strong> Resolución de ejercicios de capa hemirreductora (HVL) y retroalimentación asíncrona en Google Classroom.
+              </li>
+            </ol>
+          </article>
+
+          <!-- ABC -->
+          <article class="card method-card">
+            <div class="method-head">
+              <span class="method-badge badge-amber">ABC</span>
+              <div>
+                <span class="method-eyebrow">METODOLOGÍA 02</span>
+                <h3>Aprendizaje Basado en Casos</h3>
+              </div>
+            </div>
+            <p class="method-summary">
+              Sitúa al estudiante frente a un dilema técnico auténtico donde la teoría física fundamenta una decisión de ingeniería y seguridad radiológica.
+            </p>
+            <ol class="phase-list">
+              <li>
+                <strong>Planteamiento del caso:</strong> <em>Diseño de blindaje portátil para fuentes mixtas (γ y β⁻) en un laboratorio universitario bajo criterio ALARA.</em>
+              </li>
+              <li>
+                <strong>Análisis grupal:</strong> Equipos comparan espesores equivalentes en Agua, Aluminio y Plomo evaluando por qué un blindaje directo de alto <em>Z</em> ante electrones β⁻ incrementa la radiación de frenado (<em>Bremsstrahlung</em>).
+              </li>
+              <li>
+                <strong>Sustentación:</strong> Presentación de la configuración bicapa óptima (bajo <em>Z</em> interno + alto <em>Z</em> externo) respaldada con tablas de atenuación.
+              </li>
+            </ol>
+          </article>
+
+          <!-- AOP -->
+          <article class="card method-card">
+            <div class="method-head">
+              <span class="method-badge badge-violet">AOP</span>
+              <div>
+                <span class="method-eyebrow">METODOLOGÍA 03</span>
+                <h3>Aprendizaje Orientado a Proyectos</h3>
+              </div>
+            </div>
+            <p class="method-summary">
+              Integra física teórica, programación científica y comunicación académica mediante la construcción de un producto verificable durante la unidad.
+            </p>
+            <ol class="phase-list">
+              <li>
+                <strong>Formulación física:</strong> Definir la distribución de probabilidad de camino libre medio e interacción en 1D para N = 10 000 historias simuladas.
+              </li>
+              <li>
+                <strong>Implementación y contraste:</strong> Programar el código Monte Carlo en Python (Google Colab) y comparar la curva simulada contra mediciones tomadas en Physics Aviary.
+              </li>
+              <li>
+                <strong>Producto final:</strong> Redacción colaborativa de un reporte técnico breve con formato científico en Overleaf (LaTeX) defendido ante pares.
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · TIC Utilizadas -->
+    <section id="tic" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 · TIC UTILIZADAS</p>
+          <h2>Ecosistema de herramientas digitales y balance pedagógico</h2>
+          <p class="section-lead">
+            Selección intencionada de tecnologías para simular, calcular, evaluar y comunicar física, considerando tanto su aporte didáctico como sus limitaciones prácticas.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar herramientas TIC por categoría">
+          <div class="filter-pills">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Todas</button>
+            <button type="button" class="filter-btn" data-filter="simulacion" aria-pressed="false">Simulación y Labs</button>
+            <button type="button" class="filter-btn" data-filter="computo" aria-pressed="false">Cómputo y Edición</button>
+            <button type="button" class="filter-btn" data-filter="evaluacion" aria-pressed="false">Evaluación y LMS</button>
+            <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA y Multimedia</button>
+          </div>
+          <span class="filter-count" id="ticCount" aria-live="polite">Mostrando 8 de 8 herramientas</span>
+        </div>
+
+        <!-- 8 TIC Cards Grid -->
+        <div class="tic-grid reveal" id="ticGrid">
+          <article class="card tic-card" data-category="simulacion">
+            <div class="tic-top">
+              <span class="tic-badge cat-simulacion">Simulación y Labs</span>
+              <span class="tic-role">Exploración</span>
+            </div>
+            <h3>PhET Interactive Simulations</h3>
+            <p>
+              Permite manipular parámetros microscópicos de radiación, decaimiento y dispersión con retroalimentación visual inmediata y sin riesgo físico en el aula.
+            </p>
+            <a href="https://phet.colorado.edu/es/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="simulacion">
+            <div class="tic-top">
+              <span class="tic-badge cat-simulacion">Simulación y Labs</span>
+              <span class="tic-role">Toma de datos</span>
+            </div>
+            <h3>Physics Aviary / CloudLabs</h3>
+            <p>
+              Laboratorios virtuales con instrumentación simulada que permiten repetir mediciones de conteo radiactivo, variar absorbentes y obtener datos con fluctuación estadística.
+            </p>
+            <a href="https://www.thephysicsaviary.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="computo">
+            <div class="tic-top">
+              <span class="tic-badge cat-computo">Cómputo y Edición</span>
+              <span class="tic-role">Modelado</span>
+            </div>
+            <h3>Python en Google Colab (+ base OpenMC/Geant4)</h3>
+            <p>
+              Entorno en la nube para implementar algoritmos Monte Carlo 1D, ajustar curvas exponenciales con SciPy y acercar metodologías de transporte nuclear sin instalaciones complejas.
+            </p>
+            <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="computo">
+            <div class="tic-top">
+              <span class="tic-badge cat-computo">Cómputo y Edición</span>
+              <span class="tic-role">Comunicación</span>
+            </div>
+            <h3>Overleaf (LaTeX)</h3>
+            <p>
+              Edición colaborativa de guías docentes, ecuaciones diferenciales de transporte e informes científicos de proyecto bajo estándares académicos de la Física.
+            </p>
+            <a href="https://www.overleaf.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="evaluacion">
+            <div class="tic-top">
+              <span class="tic-badge cat-evaluacion">Evaluación y LMS</span>
+              <span class="tic-role">Tiempo real</span>
+            </div>
+            <h3>Kahoot! y Quizizz</h3>
+            <p>
+              Evaluación formativa gamificada al inicio y cierre de clase para identificar errores conceptuales comunes sobre atenuación y alcance de partículas en segundos.
+            </p>
+            <a href="https://kahoot.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="evaluacion">
+            <div class="tic-top">
+              <span class="tic-badge cat-evaluacion">Evaluación y LMS</span>
+              <span class="tic-role">Gestión LMS</span>
+            </div>
+            <h3>Google Classroom y Google Forms</h3>
+            <p>
+              Centraliza el repositorio de guías LaTeX, entrega de proyectos AOP, rúbricas transparentes y formularios de verificación previa al Aula Invertida.
+            </p>
+            <a href="https://classroom.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="ia">
+            <div class="tic-top">
+              <span class="tic-badge cat-ia">IA y Multimedia</span>
+              <span class="tic-role">Pre-clase</span>
+            </div>
+            <h3>YouTube Educativo y Khan Academy</h3>
+            <p>
+              Apoya el aprendizaje autónomo asíncrono con cápsulas visuales sobre física atómica, espectros de radiación y repaso de cálculo exponencial antes del trabajo presencial.
+            </p>
+            <a href="https://es.khanacademy.org/science/physics" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="ia">
+            <div class="tic-top">
+              <span class="tic-badge cat-ia">IA y Multimedia</span>
+              <span class="tic-role">Tutor crítico</span>
+            </div>
+            <h3>Gemini y ChatGPT (Uso pedagógico crítico)</h3>
+            <p>
+              Asistencia al docente para generar variantes contextualizadas de problemas y tutoría guiada al estudiante para depurar código Python, exigiendo verificación analítica.
+            </p>
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Explorar herramienta <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- Balance Pedagógico: Ventajas vs Limitaciones -->
+        <div class="balance-grid reveal" aria-label="Análisis crítico de ventajas y limitaciones de las TIC">
+          <article class="card balance-card balance-pros">
+            <span class="card-tag accent-teal">VENTAJAS LOGRADAS EN FÍSICA</span>
+            <h3>Aporte didáctico directo</h3>
+            <ul class="bullet-compact">
+              <li><strong>Visualización de lo invisible:</strong> Hace observable el carácter probabilístico del libre camino medio y la localización del Pico de Bragg.</li>
+              <li><strong>Seguridad y repetibilidad:</strong> Permite experimentar con fotones γ, electrones β⁻ e iones pesados sin exposición radiológica ni costo de fuentes.</li>
+              <li><strong>Competencias científicas reales:</strong> Conecta el curso teórico con Python, ajuste estadístico y comunicación en LaTeX.</li>
+            </ul>
+          </article>
+
+          <article class="card balance-card balance-cons">
+            <span class="card-tag accent-amber">GESTIÓN DE LIMITACIONES</span>
+            <h3>Riesgos mitigados en el diseño</h3>
+            <ul class="bullet-compact">
+              <li><strong>Brecha tecnológica:</strong> Se priorizan herramientas web gratuitas y ligeras (sin requerir GPU ni licencias pagadas), compatibles con laptops modestas o móvil.</li>
+              <li><strong>Dependencia y «caja negra»:</strong> Antes de simular se exige una hipótesis escrita, y luego se contrasta el resultado digital con la ecuación analítica.</li>
+              <li><strong>Uso acrítico de IA y distracción:</strong> Toda asistencia con Gemini o ChatGPT debe incluir chequeo dimensional y validación física explícita en el informe.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Contacto -->
+    <section id="contacto" class="section section-alt">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <div class="contact-main">
+            <p class="eyebrow">06 · CONTACTO ACADÉMICO</p>
+            <h2>¿Conversamos sobre docencia o simulación en Física?</h2>
+            <p>
+              Disponible para colaboración académica, proyectos de Física Computacional y grupos de estudio en simulación Monte Carlo.
+            </p>
+            <div class="contact-meta">
+              <span>Facultad de Ciencias Físicas · Universidad Nacional Mayor de San Marcos (UNMSM)</span>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-pill">
+              <span class="email-label">Correo institucional</span>
+              <strong class="email-address">juan.ibazeta1@unmsm.edu.pe</strong>
+            </div>
+            <div class="contact-buttons">
+              <a href="mailto:juan.ibazeta1@unmsm.edu.pe?subject=Contacto%20-%20Portafolio%20Docente%20de%20F%C3%ADsica" class="btn btn-primary">
+                Enviar correo
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary copy-email-btn"
+                data-email="juan.ibazeta1@unmsm.edu.pe"
+                aria-label="Copiar dirección de correo juan.ibazeta1@unmsm.edu.pe"
+              >
+                <span class="copy-label">Copiar dirección</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © 2026 <strong>Juan Sebastián Ibazeta De la Rosa</strong> · Licenciatura en Física (9no ciclo), UNMSM
+      </p>
+      <p class="footer-credit">
+        Portafolio Docente — Metodología de la Enseñanza en Física · Dra. Silvia Marisel Espinoza Suárez
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

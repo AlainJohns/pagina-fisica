@@ -1,0 +1,6 @@
+# Excluir material fuente de clase y estado local de Netlify
+*.pptx
+.netlify
+.env
+.DS_Store
+Thumbs.db

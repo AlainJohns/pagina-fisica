@@ -1,0 +1,159 @@
+/* ==========================================================================
+   Portafolio Docente en Física — Script principal
+   - Navegación móvil, Scroll-spy y Reveal
+   - Filtros TIC y Copiado de correo institucional
+   ========================================================================== */
+
+(() => {
+  'use strict';
+
+  document.documentElement.classList.add('js-enabled');
+
+  /* ------------------------------------------------------------------------
+     1. Navegación móvil, Scroll-Spy y Reveal
+     ------------------------------------------------------------------------ */
+  const navToggle = document.getElementById('navToggle');
+  const primaryNav = document.getElementById('primaryNav');
+  const navLinks = Array.from(document.querySelectorAll('.primary-nav .nav-link'));
+
+  function setMenuOpen(isOpen) {
+    if (!navToggle || !primaryNav) return;
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+    primaryNav.classList.toggle('is-open', isOpen);
+  }
+
+  if (navToggle && primaryNav) {
+    navToggle.addEventListener('click', () => {
+      const nextState = navToggle.getAttribute('aria-expanded') !== 'true';
+      setMenuOpen(nextState);
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+      }
+    });
+  }
+
+  // Scroll-spy para resaltar la sección activa
+  const trackedSections = ['presentacion', 'propuesta', 'recursos', 'metodologias', 'tic', 'contacto']
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  if (trackedSections.length > 0 && 'IntersectionObserver' in window) {
+    const spyObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const activeId = entry.target.id;
+          navLinks.forEach((link) => {
+            const matches = link.dataset.section === activeId;
+            link.classList.toggle('is-active', matches);
+          });
+        });
+      },
+      { rootMargin: '-32% 0px -55% 0px', threshold: 0.01 }
+    );
+
+    trackedSections.forEach((sec) => spyObserver.observe(sec));
+  }
+
+  // Scroll-reveal con fallback seguro
+  const revealItems = Array.from(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    revealItems.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealItems.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  /* ------------------------------------------------------------------------
+     2. Filtros de herramientas TIC
+     ------------------------------------------------------------------------ */
+  const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+  const ticCards = Array.from(document.querySelectorAll('.tic-card'));
+  const ticCount = document.getElementById('ticCount');
+
+  function applyTicFilter(category) {
+    let visible = 0;
+    ticCards.forEach((card) => {
+      const show = category === 'all' || card.dataset.category === category;
+      card.classList.toggle('is-hidden', !show);
+      if (show) visible += 1;
+    });
+
+    if (ticCount) {
+      ticCount.textContent = `Mostrando ${visible} de ${ticCards.length} herramientas`;
+    }
+  }
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const category = btn.dataset.filter || 'all';
+      filterButtons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      applyTicFilter(category);
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     3. Botones de copiar correo institucional
+     ------------------------------------------------------------------------ */
+  const copyButtons = Array.from(document.querySelectorAll('.copy-email-btn'));
+
+  async function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+
+  copyButtons.forEach((btn) => {
+    const labelEl = btn.querySelector('.copy-label');
+    const originalText = labelEl ? labelEl.textContent : 'Copiar correo';
+    let resetTimer = null;
+
+    btn.addEventListener('click', async () => {
+      const email = btn.dataset.email || 'juan.ibazeta1@unmsm.edu.pe';
+      try {
+        await copyText(email);
+        btn.classList.add('is-copied');
+        if (labelEl) labelEl.textContent = '¡Correo copiado!';
+        if (resetTimer) clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => {
+          btn.classList.remove('is-copied');
+          if (labelEl) labelEl.textContent = originalText;
+        }, 2200);
+      } catch (_) {
+        if (labelEl) labelEl.textContent = email;
+      }
+    });
+  });
+})();
