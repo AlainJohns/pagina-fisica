@@ -2,6 +2,8 @@
    Portafolio Docente en Física — Script principal
    - Navegación móvil, Scroll-spy y Reveal
    - Filtros TIC y Copiado de correo institucional
+   - Renderizado KaTeX con fallback seguro
+   - Visor modal de documentos del portafolio
    ========================================================================== */
 
 (() => {
@@ -156,4 +158,94 @@
       }
     });
   });
+
+  /* ------------------------------------------------------------------------
+     4. Renderizado seguro de ecuaciones con KaTeX
+     ------------------------------------------------------------------------ */
+  function renderMathEquations() {
+    if (!window.katex || typeof window.katex.render !== 'function') return false;
+    const mathNodes = document.querySelectorAll('.math-tex[data-tex]');
+    mathNodes.forEach((node) => {
+      if (node.dataset.katexRendered === 'true') return;
+      const tex = node.dataset.tex || '';
+      const displayMode = node.classList.contains('math-block');
+      window.katex.render(tex, node, {
+        displayMode,
+        throwOnError: false,
+      });
+      node.dataset.katexRendered = 'true';
+    });
+    return true;
+  }
+
+  if (!renderMathEquations()) {
+    window.addEventListener('load', renderMathEquations, { once: true });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Visor modal de documentos del portafolio
+     ------------------------------------------------------------------------ */
+  function initDocModal() {
+    const modal = document.getElementById('docModal');
+    const titleEl = document.getElementById('docModalTitle');
+    const frameEl = document.getElementById('docModalFrame');
+    const openTabEl = document.getElementById('docModalOpenTab');
+    const downloadEl = document.getElementById('docModalDownload');
+    const closeBtn = document.getElementById('docModalClose');
+    const triggers = Array.from(document.querySelectorAll('[data-doc-preview]'));
+
+    if (!modal || !frameEl || triggers.length === 0) return;
+
+    let lastTrigger = null;
+
+    function openModal(trigger) {
+      const previewUrl = trigger.dataset.docPreview;
+      if (!previewUrl) return;
+      const downloadUrl = trigger.dataset.docDownload || previewUrl;
+      const docTitle = trigger.dataset.docTitle || 'Vista previa del documento';
+
+      lastTrigger = trigger;
+      if (titleEl) titleEl.textContent = docTitle;
+      frameEl.src = previewUrl;
+      if (openTabEl) openTabEl.href = previewUrl;
+      if (downloadEl) downloadEl.href = downloadUrl;
+
+      modal.hidden = false;
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal() {
+      if (modal.hidden) return;
+      modal.classList.remove('is-open');
+      modal.hidden = true;
+      frameEl.src = 'about:blank';
+      document.body.style.overflow = '';
+      if (lastTrigger && typeof lastTrigger.focus === 'function') {
+        lastTrigger.focus();
+      }
+      lastTrigger = null;
+    }
+
+    triggers.forEach((btn) => {
+      btn.addEventListener('click', () => openModal(btn));
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeModal);
+    }
+
+    modal.querySelectorAll('[data-modal-close]').forEach((el) => {
+      el.addEventListener('click', closeModal);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !modal.hidden) {
+        closeModal();
+      }
+    });
+  }
+
+  initDocModal();
 })();

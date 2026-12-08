@@ -1,5 +1,6 @@
 # Excluir material fuente de clase y estado local de Netlify
 *.pptx
+Trabajos/
 .netlify
 .env
 .DS_Store

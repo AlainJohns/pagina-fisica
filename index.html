@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="./styles.css" />
   <script src="./script.js" defer></script>
 </head>
@@ -57,10 +59,10 @@
             <p class="eyebrow">01 · PORTAFOLIO DOCENTE · METODOLOGÍA DE LA ENSEÑANZA EN FÍSICA</p>
             <h1>Juan Sebastián Ibazeta De la Rosa</h1>
             <p class="hero-role">
-              Licenciatura en Física · 9no ciclo · UNMSM — Física Nuclear, Médica y Computacional
+              Licenciatura en Física · UNMSM — Física Nuclear, Médica y Computacional
             </p>
             <p class="hero-bio">
-              Estudiante de 9no ciclo de Física en la UNMSM e investigador en formación. Integro la simulación Monte Carlo de partículas, la programación científica en Python y las metodologías activas para transformar fenómenos subatómicos abstractos en modelos que el estudiante de pregrado puede visualizar, medir y validar con rigor.
+              Estudiante de Licenciatura en Física en la UNMSM e investigador en formación. Integro la simulación Monte Carlo de partículas, la programación científica en Python y las metodologías activas para transformar fenómenos subatómicos abstractos en modelos que el estudiante de pregrado puede visualizar, medir y validar con rigor.
             </p>
 
             <div class="hero-actions">
@@ -79,8 +81,8 @@
 
             <div class="hero-metrics" aria-label="Indicadores clave del perfil">
               <div class="metric-item">
-                <span class="metric-value">9no ciclo</span>
-                <span class="metric-label">UNMSM · Física</span>
+                <span class="metric-value">Pregrado · UNMSM</span>
+                <span class="metric-label">Licenciatura en Física</span>
               </div>
               <div class="metric-item">
                 <span class="metric-value">IEEE NPSS · INFISA</span>
@@ -125,6 +127,29 @@
                 Conectar las mediciones simuladas con la estadística de conteo de Poisson, regresiones lineales en escala semilogarítmica y criterios de protección radiológica ALARA.
               </p>
             </article>
+          </div>
+
+          <div class="card doc-evidence-strip">
+            <div class="doc-evidence-info">
+              <span class="card-tag accent-teal">EVIDENCIA DE IDENTIDAD DOCENTE · PDF · 3 PÁGS.</span>
+              <h3>Análisis sobre el perfil del docente universitario</h3>
+              <p>
+                Ensayo basado en Tamayo Figueroa (2016) —<strong>Resumen, Ideas principales y Opinión</strong>— que responde a la pregunta ética y humanística de conclusión: un <strong>perfil ecléctico y holístico</strong> que une dominio disciplinar, competencias (Perrenoud/Zabalza) y compromiso solidario (Freire).
+              </p>
+            </div>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/perfil-docente-universitario.pdf"
+                data-doc-title="Análisis sobre el perfil del docente universitario"
+              >
+                Vista previa PDF
+              </button>
+              <a href="./docs/perfil-docente-universitario.pdf" download class="doc-btn doc-btn-outline">
+                Descargar PDF
+              </a>
+            </div>
           </div>
         </div>
 
@@ -201,15 +226,15 @@
             <span class="meta-step">01 · NIVEL EDUCATIVO</span>
             <h3>Universitario · Pregrado</h3>
             <p>
-              Estudiantes de Ciencias Físicas e Ingeniería (5.º a 7.º ciclo) en asignaturas de <strong>Física Moderna</strong>, <strong>Física Nuclear Introductoria</strong> o <strong>Laboratorio Avanzado</strong>.
+              Estudiantes de Ciencias Físicas e Ingeniería en cursos de <strong>Física I</strong>, <strong>Física Moderna</strong> y <strong>Física Nuclear Introductoria</strong>.
             </p>
           </article>
 
           <article class="card meta-card">
-            <span class="meta-step">02 · TEMA SELECCIONADO</span>
-            <h3>Interacción de la Radiación con la Materia</h3>
+            <span class="meta-step">02 · EJES TEMÁTICOS</span>
+            <h3>Mecánica Clásica y Radiaciones</h3>
             <p>
-              Ley de atenuación exponencial de fotones <code>I(x) = I₀ e<sup>−μx</sup></code>, dispersión múltiple de electrones β⁻ y deposición selectiva de dosis en el <strong>Pico de Bragg</strong> (iones ¹²C).
+              Evidencias del curso en <strong>Energía Mecánica</strong>, <strong>Torque y Equilibrio</strong>, y <strong>Acción y Reacción</strong>, junto a mi especialidad en interacción radiación–materia (<span class="math-tex" data-tex="I(x) = I_0 e^{-\mu x}">I(x) = I₀ e<sup>−μx</sup></span>).
             </p>
           </article>
 
@@ -217,15 +242,15 @@
             <span class="meta-step">03 · METODOLOGÍA ACTIVA</span>
             <h3>Flipped + ABC + AOP</h3>
             <p>
-              Secuencia articulada: apropiación conceptual previa mediante <strong>Aula Invertida</strong>, toma de decisiones en blindaje vía <strong>ABC</strong> y modelado Monte Carlo con <strong>AOP</strong>.
+              <strong>Aula Invertida</strong> (Energía Mecánica), <strong>ABC</strong> (caso Grúa Torre – Constructora Los Andes) y <strong>AOP</strong> (<em>Enciclopedia en Videos de Demostración de Física – UNMSM</em>).
             </p>
           </article>
 
           <article class="card meta-card">
             <span class="meta-step">04 · INTEGRACIÓN TIC</span>
-            <h3>Ecosistema Web e IA</h3>
+            <h3>Ecosistema Web, Simulación e IA</h3>
             <p>
-              Simuladores interactivos (PhET), laboratorios virtuales (Physics Aviary / CloudLabs), Python en Google Colab, evaluación en vivo (Kahoot! / Quizizz) e IA como tutor crítico.
+              PhET (<em>Energía en la Pista de Patinaje</em>), plataforma web AOP (Firebase), matrices de validez (Bloom), Python en Google Colab, evaluación en vivo (Kahoot!/Quizizz) e IA como tutor crítico.
             </p>
           </article>
         </div>
@@ -246,86 +271,141 @@
         <div class="two-col-grid reveal">
           <article class="card resource-card">
             <div class="resource-top">
-              <span class="card-tag accent-teal">MATERIAL TEÓRICO-PRÁCTICO</span>
-              <span class="mono-pill">LaTeX · PDF</span>
+              <span class="card-tag accent-teal">ENSAYO PEDAGÓGICO · LaTeX</span>
+              <span class="mono-pill">PDF · 3 págs.</span>
             </div>
-            <h3>Guías de Aprendizaje y Solucionarios</h3>
+            <h3>Análisis sobre el perfil del docente universitario</h3>
             <p>
-              Fichas estructuradas con la deducción paso a paso de la ley de Beer-Lambert, cálculo de la capa hemirreductora (<code>HVL = ln(2) / μ</code>), ejercicios resueltos con análisis dimensional y problemas graduados por dificultad.
+              Análisis de <em>Tamayo Figueroa (2016)</em> estructurado en <strong>Resumen, Ideas principales, Opinión y respuesta a la conclusión</strong> sobre qué perfil responde mejor a las demandas laborales, éticas y humanísticas de la sociedad actual.
             </p>
             <ul class="bullet-compact">
-              <li>Incluye formulario de secciones eficaces (fotoeléctrico, Compton y pares).</li>
-              <li>Preguntas de predicción conceptual previas a cada cálculo numérico.</li>
+              <li>Contrasta el modelo tradicional, por competencias y crítico-reflexivo (Freire).</li>
+              <li>Concluye en un <strong>perfil ecléctico y holístico</strong> frente al individualismo y la deshumanización.</li>
             </ul>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/perfil-docente-universitario.pdf"
+                data-doc-title="Análisis sobre el perfil del docente universitario"
+              >
+                Vista previa PDF
+              </button>
+              <a href="./docs/perfil-docente-universitario.pdf" download class="doc-btn doc-btn-outline">
+                Descargar PDF
+              </a>
+            </div>
           </article>
 
           <article class="card resource-card">
             <div class="resource-top">
-              <span class="card-tag accent-violet">CÓMPUTO EN LA NUBE</span>
-              <span class="mono-pill">Python · Colab</span>
+              <span class="card-tag accent-violet">PROGRAMA TU CLASE · CLASE INVERTIDA</span>
+              <span class="mono-pill">PDF · 11 págs.</span>
             </div>
-            <h3>Cuadernos Interactivos y Simuladores</h3>
+            <h3>Energía Mecánica: Trabajo, Potencia y Conservación</h3>
             <p>
-              Plantillas ejecutables en Google Colab para muestrear caminos libres medios estocásticos <code>s = −ln(1 − u)/μ</code>, graficar histogramas de penetración y contrastar resultados estocásticos con curvas analíticas teóricas.
+              Diseño completo de sesión invertida (<strong>Física I · Pregrado</strong>) organizado en <strong>ANTES, DURANTE y DESPUÉS</strong>, integrando video pre-clase, lectura de Serway (Cap. 7), simulador <strong>PhET</strong> y problemas de aplicación real.
             </p>
             <ul class="bullet-compact">
-              <li>Cero configuración local: funciona desde cualquier navegador web.</li>
-              <li>Inspirado en flujos de trabajo de <code>OpenMC</code> y <code>Geant4</code> simplificados a 1D.</li>
+              <li>Preguntas previas de análisis sobre trabajo negativo, conservación y energía elástica.</li>
+              <li>Actividad de aplicación real: bloque con fricción, péndulo simple y eficiencia de una bomba.</li>
             </ul>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/flipped-energia-mecanica.pdf"
+                data-doc-title="Clase Invertida de Física I – Energía Mecánica"
+              >
+                Vista previa PDF
+              </button>
+              <a href="https://www.youtube.com/watch?v=EqZ8opzmgis" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-outline">
+                Video pre-clase ↗
+              </a>
+              <a href="https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_all.html?locale=es" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-outline">
+                Simulador PhET ↗
+              </a>
+            </div>
           </article>
 
           <article class="card resource-card">
             <div class="resource-top">
-              <span class="card-tag accent-amber">MULTIMEDIA PRE-CLASE</span>
-              <span class="mono-pill">8–12 min</span>
+              <span class="card-tag accent-amber">CASO TÉCNICO · ABC</span>
+              <span class="mono-pill">PDF · 9 págs.</span>
             </div>
-            <h3>Cápsulas Audiovisuales y Mapas de Interacción</h3>
+            <h3>Grúa Torre – Constructora Los Andes</h3>
             <p>
-              Microvideos explicativos acompañados de mapas conceptuales sobre el dominio de cada mecanismo de interacción según el número atómico <em>Z</em> del material y la energía incidente <em>E₀</em> del haz.
+              Dilema de ingeniería y seguridad estructural resuelto mediante el modelo <span class="math-tex" data-tex="\tau = r \cdot m \cdot g">τ = r · m · g</span> y el criterio límite del fabricante (<span class="math-tex" data-tex="666\,400\ \mathrm{N\cdot m}">666 400 N·m</span>), con 8 preguntas graduadas y 5 alternativas técnicas.
             </p>
             <ul class="bullet-compact">
-              <li>Comparación visual entre frenado fotónico, electrónico y hadrónico.</li>
-              <li>Subtitulados y acompañados de un control diagnóstico breve antes de clase.</li>
+              <li>Integra evidencia cuantitativa (<span class="math-tex" data-tex="\tau_L = 784\,000\ \mathrm{N\cdot m}">τ_L = 784 000 N·m</span>) con toma de decisiones en obra.</li>
+              <li>Evalúa seguridad, cronograma y costo sin trasladar el riesgo a otra operación.</li>
             </ul>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/abc-grua-torre.pdf"
+                data-doc-title="Aprendizaje Basado en Casos: Grúa Torre – Constructora Los Andes"
+              >
+                Vista previa PDF
+              </button>
+              <a href="./docs/abc-grua-torre.pdf" download class="doc-btn doc-btn-outline">
+                Descargar PDF
+              </a>
+            </div>
           </article>
 
           <article class="card resource-card">
             <div class="resource-top">
-              <span class="card-tag accent-teal">EXPERIMENTACIÓN VIRTUAL</span>
-              <span class="mono-pill">Datos · Casos</span>
+              <span class="card-tag accent-teal">RUTA DOCUMENTAL · AOP</span>
+              <span class="mono-pill">PDF · Web</span>
             </div>
-            <h3>Protocolos de Laboratorio Virtual y Banco de Casos</h3>
+            <h3>Enciclopedia en Videos de Demostración de Física</h3>
             <p>
-              Guías de toma de datos con detectores Geiger-Müller virtuales variando espesor y material, incorporando propagación de incertidumbre de Poisson (<code>σₙ = √N</code>) y regresión lineal de <code>ln(I/I₀) = −μx</code>.
+              Documentación del planteamiento de preguntas basadas en videos experimentales (Capítulos 1–9; <strong>Cap. VI: Acción y Reacción</strong>) y su proceso de validación conceptual antes del despliegue en la plataforma web.
             </p>
             <ul class="bullet-compact">
-              <li>Rúbricas claras para informes científicos breves y defensa de casos.</li>
-              <li>Elimina riesgos radiológicos reales y facilita repetir ensayos.</li>
+              <li><strong>Planteamiento (DISCOS):</strong> Banco de ítems contextualizados a partir de videos de laboratorio.</li>
+              <li><strong>Validación y despliegue:</strong> Preguntas revisadas por criterios pedagógicos y publicadas en la plataforma Firebase.</li>
             </ul>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/aop-planteamiento.pdf"
+                data-doc-title="AOP — Planteamiento de preguntas (Enciclopedia en Videos)"
+              >
+                Planteamiento (PDF)
+              </button>
+              <a href="https://project01-24faf.web.app/#view-student-workspace" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-outline">
+                Ir a la web AOP ↗
+              </a>
+            </div>
           </article>
         </div>
 
         <!-- Secuencia de Sesión Modelo -->
-        <div class="sequence-strip card reveal" aria-label="Secuencia didáctica de una sesión modelo">
+        <div class="sequence-strip card reveal" aria-label="Secuencia didáctica de la sesión modelo de Energía Mecánica">
           <div class="sequence-header">
-            <span class="eyebrow">SECUENCIA DE SESIÓN MODELO</span>
-            <h3>Articulación de recursos en una clase universitaria de 2 horas</h3>
+            <span class="eyebrow">ESTRUCTURA FLIPPED · PROGRAMA TU CLASE (FÍSICA I)</span>
+            <h3>Articulación Antes · Durante · Después en Energía Mecánica</h3>
           </div>
           <div class="sequence-steps">
             <div class="seq-step">
-              <span class="seq-badge">ANTES · 25 min</span>
-              <h4>Exploración autónoma</h4>
-              <p>Cápsula audiovisual + prueba rápida de atenuación en el simulador PhET + cuestionario diagnóstico en Google Forms.</p>
+              <span class="seq-badge">ANTES · Teoría en casa</span>
+              <h4>Video y lectura guiada</h4>
+              <p>Video «Trabajo y el principio de trabajo-energía» (YouTube), lectura del Capítulo 7 de Serway (7.1–7.6) y registro de dudas específicas.</p>
             </div>
             <div class="seq-step">
-              <span class="seq-badge">DURANTE · 90 min</span>
-              <h4>Discusión y laboratorio</h4>
-              <p><em>Peer Instruction</em> con Kahoot!, toma de datos virtuales (Pb vs. Al vs. Agua) y resolución colaborativa del caso de blindaje.</p>
+              <span class="seq-badge">DURANTE · Actividad en aula</span>
+              <h4>PhET y aplicación real</h4>
+              <p>Resolución de dudas, laboratorio virtual en <strong>PhET (Pista de Patinaje)</strong> con y sin fricción, y 3 problemas contextualizados en equipo.</p>
             </div>
             <div class="seq-step">
-              <span class="seq-badge">DESPUÉS · Autónomo</span>
-              <h4>Modelado y síntesis</h4>
-              <p>Ajuste de la curva en Python (Google Colab), verificación del error relativo frente a la teoría y entrega en Google Classroom.</p>
+              <span class="seq-badge">DESPUÉS · Reflexión y evaluación</span>
+              <h4>Síntesis y verificación</h4>
+              <p>Contrastación de barras energéticas, reflexión sobre eficiencia física y evaluación formativa con retroalimentación en plataforma.</p>
             </div>
           </div>
         </div>
@@ -339,7 +419,7 @@
           <p class="eyebrow">04 · METODOLOGÍAS ACTIVAS</p>
           <h2>Cómo se enseña el tema en el aula</h2>
           <p class="section-lead">
-            Tres metodologías complementarias recomendadas en el curso, aterrizadas en actividades concretas sobre interacción radiación-materia.
+            Tres metodologías activas desarrolladas durante el curso con evidencias reales en Mecánica Clásica y en el proyecto colaborativo web de la Facultad de Ciencias Físicas.
           </p>
         </div>
 
@@ -354,19 +434,32 @@
               </div>
             </div>
             <p class="method-summary">
-              Traslada la exposición teórica inicial fuera del aula para dedicar el tiempo presencial al debate conceptual, la experimentación y la resolución guiada de dudas.
+              Aplicada en <strong>Física I: Energía Mecánica (Trabajo, Potencia y Conservación)</strong>, trasladando la revisión teórica fuera del aula para priorizar la experimentación y resolución colaborativa.
             </p>
             <ol class="phase-list">
               <li>
-                <strong>Pre-clase:</strong> El estudiante revisa la cápsula sobre fotones y partículas cargadas y resuelve un quiz de 4 preguntas en Quizizz para detectar concepciones previas erróneas.
+                <strong>Antes (teoría en casa):</strong> Video <em>«Trabajo y el principio de trabajo-energía»</em> (YouTube), lectura de Serway Cap. 7 (7.1–7.6) y anotación de dudas específicas.
               </li>
               <li>
-                <strong>En clase:</strong> Votación conceptual con Kahoot! (<em>«¿Qué material produce menor radiación secundaria ante electrones rápidos?»</em>) y contraste inmediato mediante simulaciones interactivas en PhET.
+                <strong>Durante (actividad en aula):</strong> Aclaración de trabajo negativo y energía elástica, laboratorio virtual en <strong>PhET (Pista de Patinaje)</strong> y análisis en equipo de 3 problemas reales (fricción, péndulo y potencia de bomba).
               </li>
               <li>
-                <strong>Post-clase:</strong> Resolución de ejercicios de capa hemirreductora (HVL) y retroalimentación asíncrona en Google Classroom.
+                <strong>Después (reflexión y evaluación):</strong> Síntesis de conservación de energía mecánica con y sin fricción y evaluación formativa en plataforma.
               </li>
             </ol>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/flipped-energia-mecanica.pdf"
+                data-doc-title="Clase Invertida de Física I – Energía Mecánica"
+              >
+                Ver presentación PDF
+              </button>
+              <a href="https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_all.html?locale=es" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-outline">
+                Abrir PhET ↗
+              </a>
+            </div>
           </article>
 
           <!-- ABC -->
@@ -379,19 +472,32 @@
               </div>
             </div>
             <p class="method-summary">
-              Sitúa al estudiante frente a un dilema técnico auténtico donde la teoría física fundamenta una decisión de ingeniería y seguridad radiológica.
+              Implementada con el caso <strong>«Grúa Torre – Constructora Los Andes»</strong>, donde el cálculo de equilibrio rotacional fundamenta una decisión de seguridad e ingeniería.
             </p>
             <ol class="phase-list">
               <li>
-                <strong>Planteamiento del caso:</strong> <em>Diseño de blindaje portátil para fuentes mixtas (γ y β⁻) en un laboratorio universitario bajo criterio ALARA.</em>
+                <strong>Planteamiento del caso:</strong> <em>Alarma de sobrecarga al intentar izar 2 500 kg de acero a 32 m del mástil bajo presión del cronograma.</em>
               </li>
               <li>
-                <strong>Análisis grupal:</strong> Equipos comparan espesores equivalentes en Agua, Aluminio y Plomo evaluando por qué un blindaje directo de alto <em>Z</em> ante electrones β⁻ incrementa la radiación de frenado (<em>Bremsstrahlung</em>).
+                <strong>Evidencia cuantitativa:</strong> Cálculo de torques con <span class="math-tex" data-tex="\tau = r \cdot m \cdot g">τ = r · m · g</span> demostrando que <span class="math-tex" data-tex="\tau_L = 784\,000\ \mathrm{N\cdot m}">τ_L = 784 000 N·m</span> excede el límite del 85% (<span class="math-tex" data-tex="666\,400\ \mathrm{N\cdot m}">666 400 N·m</span>).
               </li>
               <li>
-                <strong>Sustentación:</strong> Presentación de la configuración bicapa óptima (bajo <em>Z</em> interno + alto <em>Z</em> externo) respaldada con tablas de atenuación.
+                <strong>Debate y decisión:</strong> Argumentación entre 5 alternativas viables (reducir radio de trabajo, redistribuir carga, cambiar grúa, verificar contrapeso o detener maniobra).
               </li>
             </ol>
+            <div class="doc-actions">
+              <button
+                type="button"
+                class="doc-btn"
+                data-doc-preview="./docs/abc-grua-torre.pdf"
+                data-doc-title="Aprendizaje Basado en Casos: Grúa Torre – Constructora Los Andes"
+              >
+                Ver caso ABC (PDF)
+              </button>
+              <a href="./docs/abc-grua-torre.pdf" download class="doc-btn doc-btn-outline">
+                Descargar PDF
+              </a>
+            </div>
           </article>
 
           <!-- AOP -->
@@ -404,20 +510,71 @@
               </div>
             </div>
             <p class="method-summary">
-              Integra física teórica, programación científica y comunicación académica mediante la construcción de un producto verificable durante la unidad.
+              Construcción de la plataforma web <strong>«Enciclopedia en Videos de Demostración de Física – UNMSM»</strong>, con mi enfoque centrado en el <strong>planteamiento de preguntas y validación de contenido</strong>.
             </p>
             <ol class="phase-list">
               <li>
-                <strong>Formulación física:</strong> Definir la distribución de probabilidad de camino libre medio e interacción en 1D para N = 10 000 historias simuladas.
+                <strong>Planteamiento (Videos → Preguntas):</strong> Creación de ítems conceptuales a partir de videos experimentales («DISCOS», Caps. 1–9), liderando el <strong>Cap. VI: Acción y Reacción</strong> (6 videos: deslizadores, carro sobre tabla, vela y cohete de CO₂).
               </li>
               <li>
-                <strong>Implementación y contraste:</strong> Programar el código Monte Carlo en Python (Google Colab) y comparar la curva simulada contra mediciones tomadas en Physics Aviary.
+                <strong>Validación de contenido (Bloom + Jueces):</strong> Estructuración de la matriz de validez (8 ítems en <em>Comprender, Aplicar, Analizar y Evaluar</em>) con indicadores de logro revisados por jueces académicos antes de su publicación.
               </li>
               <li>
-                <strong>Producto final:</strong> Redacción colaborativa de un reporte técnico breve con formato científico en Overleaf (LaTeX) defendido ante pares.
+                <strong>Publicación en plataforma web:</strong> Despliegue de las preguntas validadas en el espacio interactivo de evaluación en vivo para estudiantes de la FCF–UNMSM.
               </li>
             </ol>
+            <div class="doc-actions">
+              <a href="https://project01-24faf.web.app/#view-student-workspace" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                Abrir Web AOP ↗
+              </a>
+            </div>
           </article>
+        </div>
+
+        <!-- Panel oscuro vertical de Ruta del Proyecto AOP -->
+        <div class="aop-route-panel reveal" aria-label="Ruta documental del proyecto AOP: planteamiento, validación y despliegue web">
+          <div class="aop-route-head">
+            <div>
+              <span class="card-tag accent-teal">RUTA DEL PROYECTO AOP · ENCICLOPEDIA EN VIDEOS DE DEMOSTRACIÓN</span>
+              <h3>Flujo de trabajo: del video experimental a la evaluación web validada</h3>
+            </div>
+            <span class="aop-role-badge">Enfoque: Planteamiento y Validación · Cap. VI</span>
+          </div>
+
+          <ol class="aop-timeline">
+            <li class="aop-step">
+              <div class="aop-step-marker" aria-hidden="true">01</div>
+              <div class="aop-step-body">
+                <span class="aop-step-num">FASE 01 · PLANTEAMIENTO</span>
+                <h4>Creación de preguntas en base a videos</h4>
+                <p>
+                  Redacción y estructuración de preguntas conceptuales a partir de demostraciones experimentales. Responsable del <strong>Capítulo VI (Acción y Reacción)</strong>: 6 videos sobre tercera ley de Newton, centro de masa y propulsión.
+                </p>
+              </div>
+            </li>
+
+            <li class="aop-step">
+              <div class="aop-step-marker" aria-hidden="true">02</div>
+              <div class="aop-step-body">
+                <span class="aop-step-num">FASE 02 · VALIDACIÓN</span>
+                <h4>Revisión por taxonomía de Bloom y juicio de expertos</h4>
+                <p>
+                  Evaluación de validez de contenido antes de publicar en la web: alineamiento de cada ítem por niveles cognitivos de <strong>Bloom</strong> (<em>Comprender, Aplicar, Analizar y Evaluar</em>), indicadores de logro y revisión por jueces académicos (documentación de uso interno).
+                </p>
+              </div>
+            </li>
+
+            <li class="aop-step">
+              <div class="aop-step-marker" aria-hidden="true">03</div>
+              <div class="aop-step-body">
+                <span class="aop-step-num">FASE 03 · DESPLIEGUE WEB</span>
+                <h4>Integración en plataforma interactiva</h4>
+                <p>
+                  Publicación de los cuestionarios validados en el portal <strong>Sistema de Evaluación en Vivo – Física (UNMSM)</strong> con salas estudiantiles y espacio de trabajo interactivo.
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -438,121 +595,94 @@
           <div class="filter-pills">
             <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Todas</button>
             <button type="button" class="filter-btn" data-filter="simulacion" aria-pressed="false">Simulación y Labs</button>
-            <button type="button" class="filter-btn" data-filter="computo" aria-pressed="false">Cómputo y Edición</button>
-            <button type="button" class="filter-btn" data-filter="evaluacion" aria-pressed="false">Evaluación y LMS</button>
-            <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA y Multimedia</button>
+            <button type="button" class="filter-btn" data-filter="computo" aria-pressed="false">Cómputo y Web</button>
+            <button type="button" class="filter-btn" data-filter="evaluacion" aria-pressed="false">Evaluación</button>
+            <button type="button" class="filter-btn" data-filter="multimedia" aria-pressed="false">Multimedia</button>
+            <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA Educativa</button>
           </div>
-          <span class="filter-count" id="ticCount" aria-live="polite">Mostrando 8 de 8 herramientas</span>
+          <span class="filter-count" id="ticCount" aria-live="polite">Mostrando 6 de 6 herramientas</span>
         </div>
 
-        <!-- 8 TIC Cards Grid -->
+        <!-- 6 TIC Cards Grid -->
         <div class="tic-grid reveal" id="ticGrid">
           <article class="card tic-card" data-category="simulacion">
             <div class="tic-top">
               <span class="tic-badge cat-simulacion">Simulación y Labs</span>
-              <span class="tic-role">Exploración</span>
+              <span class="tic-role">Clase Invertida</span>
             </div>
-            <h3>PhET Interactive Simulations</h3>
+            <h3>PhET: Energía en la Pista de Patinaje</h3>
             <p>
-              Permite manipular parámetros microscópicos de radiación, decaimiento y dispersión con retroalimentación visual inmediata y sin riesgo físico en el aula.
+              Simulador HTML5 gratuito utilizado directamente en la guía de Física I para visualizar energía cinética, potencial y térmica con y sin fricción.
             </p>
-            <a href="https://phet.colorado.edu/es/" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <article class="card tic-card" data-category="simulacion">
-            <div class="tic-top">
-              <span class="tic-badge cat-simulacion">Simulación y Labs</span>
-              <span class="tic-role">Toma de datos</span>
-            </div>
-            <h3>Physics Aviary / CloudLabs</h3>
-            <p>
-              Laboratorios virtuales con instrumentación simulada que permiten repetir mediciones de conteo radiactivo, variar absorbentes y obtener datos con fluctuación estadística.
-            </p>
-            <a href="https://www.thephysicsaviary.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
+            <a href="https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_all.html?locale=es" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Abrir simulación PhET <span aria-hidden="true">↗</span>
             </a>
           </article>
 
           <article class="card tic-card" data-category="computo">
             <div class="tic-top">
-              <span class="tic-badge cat-computo">Cómputo y Edición</span>
-              <span class="tic-role">Modelado</span>
+              <span class="tic-badge cat-computo">Cómputo y Web</span>
+              <span class="tic-role">Proyecto AOP</span>
             </div>
-            <h3>Python en Google Colab (+ base OpenMC/Geant4)</h3>
+            <h3>Plataforma Web AOP (Firebase) y Excel</h3>
             <p>
-              Entorno en la nube para implementar algoritmos Monte Carlo 1D, ajustar curvas exponenciales con SciPy y acercar metodologías de transporte nuclear sin instalaciones complejas.
+              Portal interactivo de evaluación en vivo de la FCF–UNMSM alimentado con bancos de preguntas estructurados en Word y matrices de validez de contenido (Bloom) en Excel.
+            </p>
+            <a href="https://project01-24faf.web.app/#view-student-workspace" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Ir a plataforma AOP <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="card tic-card" data-category="computo">
+            <div class="tic-top">
+              <span class="tic-badge cat-computo">Cómputo y Web</span>
+              <span class="tic-role">Modelado · LaTeX</span>
+            </div>
+            <h3>Python (Google Colab) y Overleaf</h3>
+            <p>
+              Entorno en la nube para simulaciones Monte Carlo 1D de especialidad sin instalación local, junto a edición académica en LaTeX para ensayos y guías docentes.
             </p>
             <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <article class="card tic-card" data-category="computo">
-            <div class="tic-top">
-              <span class="tic-badge cat-computo">Cómputo y Edición</span>
-              <span class="tic-role">Comunicación</span>
-            </div>
-            <h3>Overleaf (LaTeX)</h3>
-            <p>
-              Edición colaborativa de guías docentes, ecuaciones diferenciales de transporte e informes científicos de proyecto bajo estándares académicos de la Física.
-            </p>
-            <a href="https://www.overleaf.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
+              Abrir Google Colab <span aria-hidden="true">↗</span>
             </a>
           </article>
 
           <article class="card tic-card" data-category="evaluacion">
             <div class="tic-top">
-              <span class="tic-badge cat-evaluacion">Evaluación y LMS</span>
+              <span class="tic-badge cat-evaluacion">Evaluación</span>
               <span class="tic-role">Tiempo real</span>
             </div>
             <h3>Kahoot! y Quizizz</h3>
             <p>
-              Evaluación formativa gamificada al inicio y cierre de clase para identificar errores conceptuales comunes sobre atenuación y alcance de partículas en segundos.
+              Evaluación formativa en vivo al inicio y cierre de clase para identificar errores conceptuales comunes y reforzar la participación estudiantil en segundos.
             </p>
             <a href="https://kahoot.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
               Explorar herramienta <span aria-hidden="true">↗</span>
             </a>
           </article>
 
-          <article class="card tic-card" data-category="evaluacion">
+          <article class="card tic-card" data-category="multimedia">
             <div class="tic-top">
-              <span class="tic-badge cat-evaluacion">Evaluación y LMS</span>
-              <span class="tic-role">Gestión LMS</span>
-            </div>
-            <h3>Google Classroom y Google Forms</h3>
-            <p>
-              Centraliza el repositorio de guías LaTeX, entrega de proyectos AOP, rúbricas transparentes y formularios de verificación previa al Aula Invertida.
-            </p>
-            <a href="https://classroom.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <article class="card tic-card" data-category="ia">
-            <div class="tic-top">
-              <span class="tic-badge cat-ia">IA y Multimedia</span>
-              <span class="tic-role">Pre-clase</span>
+              <span class="tic-badge cat-multimedia">Multimedia</span>
+              <span class="tic-role">Autoaprendizaje</span>
             </div>
             <h3>YouTube Educativo y Khan Academy</h3>
             <p>
-              Apoya el aprendizaje autónomo asíncrono con cápsulas visuales sobre física atómica, espectros de radiación y repaso de cálculo exponencial antes del trabajo presencial.
+              Recursos audiovisuales y de autoaprendizaje asíncrono (como la cápsula de <em>Trabajo y Energía</em> usada en Clase Invertida y los videos experimentales del proyecto AOP).
             </p>
-            <a href="https://es.khanacademy.org/science/physics" target="_blank" rel="noopener noreferrer" class="tic-link">
-              Explorar herramienta <span aria-hidden="true">↗</span>
+            <a href="https://www.youtube.com/watch?v=EqZ8opzmgis" target="_blank" rel="noopener noreferrer" class="tic-link">
+              Ver video usado en clase <span aria-hidden="true">↗</span>
             </a>
           </article>
 
           <article class="card tic-card" data-category="ia">
             <div class="tic-top">
-              <span class="tic-badge cat-ia">IA y Multimedia</span>
+              <span class="tic-badge cat-ia">IA Educativa</span>
               <span class="tic-role">Tutor crítico</span>
             </div>
             <h3>Gemini y ChatGPT (Uso pedagógico crítico)</h3>
             <p>
-              Asistencia al docente para generar variantes contextualizadas de problemas y tutoría guiada al estudiante para depurar código Python, exigiendo verificación analítica.
+              Asistencia al docente para diseñar variantes de ejercicios, depurar guías de problemas y funcionar como tutor virtual con retroalimentación inmediata bajo verificación física.
             </p>
             <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="tic-link">
               Explorar herramienta <span aria-hidden="true">↗</span>
@@ -566,9 +696,9 @@
             <span class="card-tag accent-teal">VENTAJAS LOGRADAS EN FÍSICA</span>
             <h3>Aporte didáctico directo</h3>
             <ul class="bullet-compact">
-              <li><strong>Visualización de lo invisible:</strong> Hace observable el carácter probabilístico del libre camino medio y la localización del Pico de Bragg.</li>
-              <li><strong>Seguridad y repetibilidad:</strong> Permite experimentar con fotones γ, electrones β⁻ e iones pesados sin exposición radiológica ni costo de fuentes.</li>
-              <li><strong>Competencias científicas reales:</strong> Conecta el curso teórico con Python, ajuste estadístico y comunicación en LaTeX.</li>
+              <li><strong>Visualización e interactividad:</strong> Hace observables conceptos abstractos (energía mecánica en PhET, torques críticos o trayectorias Monte Carlo) con retroalimentación inmediata.</li>
+              <li><strong>Motivación y aprendizaje personalizado:</strong> Cada estudiante avanza a su ritmo con videos pre-clase, cuestionarios validados por niveles de Bloom y simulaciones seguras.</li>
+              <li><strong>Competencias científicas reales:</strong> Conecta el curso teórico con Python en la nube, matrices de análisis y comunicación científica en LaTeX.</li>
             </ul>
           </article>
 
@@ -576,9 +706,9 @@
             <span class="card-tag accent-amber">GESTIÓN DE LIMITACIONES</span>
             <h3>Riesgos mitigados en el diseño</h3>
             <ul class="bullet-compact">
-              <li><strong>Brecha tecnológica:</strong> Se priorizan herramientas web gratuitas y ligeras (sin requerir GPU ni licencias pagadas), compatibles con laptops modestas o móvil.</li>
-              <li><strong>Dependencia y «caja negra»:</strong> Antes de simular se exige una hipótesis escrita, y luego se contrasta el resultado digital con la ecuación analítica.</li>
-              <li><strong>Uso acrítico de IA y distracción:</strong> Toda asistencia con Gemini o ChatGPT debe incluir chequeo dimensional y validación física explícita en el informe.</li>
+              <li><strong>Brecha digital y conectividad:</strong> Se priorizan herramientas gratuitas y ligeras (PhET HTML5, web AOP, Colab), dejando guías en PDF descargables por si falla la conexión en aula.</li>
+              <li><strong>Dependencia y «caja negra»:</strong> Antes de simular se exige formular hipótesis y luego contrastar los resultados con el modelo analítico y criterio físico.</li>
+              <li><strong>Capacitación docente y distracciones:</strong> Se acompañan las sesiones con protocolos claros de uso crítico de IA, rúbricas concretas y validación previa por jueces académicos.</li>
             </ul>
           </article>
         </div>
@@ -588,7 +718,7 @@
     <!-- 06 · Contacto -->
     <section id="contacto" class="section section-alt">
       <div class="container">
-        <div class="contact-card card reveal">
+        <div class="contact-card contact-panel-dark card reveal">
           <div class="contact-main">
             <p class="eyebrow">06 · CONTACTO ACADÉMICO</p>
             <h2>¿Conversamos sobre docencia o simulación en Física?</h2>
@@ -627,12 +757,39 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>
-        © 2026 <strong>Juan Sebastián Ibazeta De la Rosa</strong> · Licenciatura en Física (9no ciclo), UNMSM
+        © 2026 <strong>Juan Sebastián Ibazeta De la Rosa</strong> · Licenciatura en Física, UNMSM
       </p>
       <p class="footer-credit">
         Portafolio Docente — Metodología de la Enseñanza en Física · Dra. Silvia Marisel Espinoza Suárez
       </p>
     </div>
   </footer>
+
+  <!-- Modal Visor de Documentos -->
+  <div class="doc-modal" id="docModal" role="dialog" aria-modal="true" aria-labelledby="docModalTitle" hidden>
+    <div class="doc-modal-backdrop" data-modal-close></div>
+    <div class="doc-modal-dialog">
+      <div class="doc-modal-header">
+        <div class="doc-modal-heading">
+          <span class="doc-modal-eyebrow">EVIDENCIA DEL PORTAFOLIO</span>
+          <h3 id="docModalTitle">Vista previa del documento</h3>
+        </div>
+        <div class="doc-modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-outline" id="docModalOpenTab">
+            Abrir en pestaña ↗
+          </a>
+          <a href="#" download class="doc-btn" id="docModalDownload">
+            Descargar
+          </a>
+          <button type="button" class="doc-modal-close" id="docModalClose" aria-label="Cerrar visor de documento">
+            Cerrar ✕
+          </button>
+        </div>
+      </div>
+      <div class="doc-modal-body">
+        <iframe id="docModalFrame" class="doc-modal-frame" title="Vista previa del documento"></iframe>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
